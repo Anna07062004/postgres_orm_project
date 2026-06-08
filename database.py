@@ -17,7 +17,7 @@ engine = create_engine(
 
 SessionLocal = sessionmaker(
     bind=engine,
-    autoflosh=False
+    autoflush=False
 )
 
 class Base(DeclarativeBase):
